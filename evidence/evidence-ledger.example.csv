@@ -1,0 +1,6 @@
+claim,value,definition,period_or_cohort,source,confidence,slide
+Recurring revenue,"[VERIFIED MRR]",Collected monthly revenue,"[MONTH YYYY]; n=[N] paying customers","Invoice and bank record",verified,1
+Gross margin,"[VERIFIED %]","Revenue less direct delivery costs","[PERIOD]; n=[N] customers","Cost ledger",verified,5
+Automation rate,"[MEASURED %]","Share of workflow steps completed without human intervention","[PERIOD]; n=[N] workflows","Workflow logs",measured,5
+Customer outcome,"[VERIFIED OUTCOME]","Metric and baseline agreed with customer","[COHORT/PERIOD]","Customer-approved case study",verified,7
+

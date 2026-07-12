@@ -1,0 +1,17 @@
+{
+  "name": "brandvirality-yc-deck",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup-runtime.mjs",
+    "build": "node src/build-deck.mjs",
+    "qa:overflow": "node scripts/run-slide-qa.mjs overflow",
+    "qa:render": "node scripts/run-slide-qa.mjs render",
+    "qa": "npm run qa:overflow && npm run qa:render"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

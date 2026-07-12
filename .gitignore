@@ -1,0 +1,41 @@
+# Generated presentation deliverables
+output/
+outputs/
+dist/
+*.pptx
+*.pdf
+
+# Rendered previews and QA artifacts
+preview/
+previews/
+qa/
+layout/
+*.inspect.ndjson
+*-montage.*
+*-contact-sheet.*
+
+# Local scratch and dependencies
+tmp/
+.tmp/
+node_modules/
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets/
+
+# Private evidence working files: commit only the documentation and blank example.
+evidence/*
+!evidence/README.md
+!evidence/evidence-ledger.example.csv
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
